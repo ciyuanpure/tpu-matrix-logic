@@ -1,0 +1,19 @@
+tpu-matrix-logic
+Copyright 2026 the tpu-matrix-logic authors
+Licensed under the Apache License, Version 2.0.
+
+This project contains code adapted from MOSS-TTS
+(https://github.com/OpenMOSS/MOSS-TTS, commit 6d24d68, Apache License 2.0,
+Copyright 2026 OpenMOSS Team, Fudan University, SII and MOSI):
+
+- The state rules in tpu_matrix_logic/delay.py, their gate-level form in
+  tpu_matrix_logic/gates.py and the statements quoted in tests/test_delay.py
+  come from moss_tts_delay/modeling_moss_tts.py, Copyright 2026 OpenMOSS and
+  the HuggingFace Inc. team. All rights reserved.
+- reference_probs in tpu_matrix_logic/sampling.py comes from
+  moss_tts_delay/inference_utils.py, Copyright 2026 OpenMOSS team. All rights
+  reserved.
+
+The library code was rewritten without in-place and boolean-mask updates so
+that shapes stay fixed. The tests keep the original statements, with the
+sampled ids passed in.

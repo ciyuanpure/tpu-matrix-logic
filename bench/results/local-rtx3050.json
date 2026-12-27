@@ -1,0 +1,92 @@
+{
+ "torch": "2.7.0+cu126",
+ "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+ "cases": {
+  "state step": {
+   "rules (compare + where)": {
+    "operations": 61,
+    "products": 0,
+    "cpu_ms": 0.233,
+    "cuda_ms": 0.873
+   },
+   "one product per gate": {
+    "operations": 4948,
+    "products": 634,
+    "cpu_ms": 18.87,
+    "cuda_ms": 47.179
+   },
+   "table, one-hot @ table": {
+    "operations": 58,
+    "products": 7,
+    "cpu_ms": 0.43,
+    "cuda_ms": 0.948
+   },
+   "table, by row number": {
+    "operations": 30,
+    "products": 0,
+    "cpu_ms": 0.167,
+    "cuda_ms": 0.51
+   }
+  },
+  "text mask": {
+   "rules (compare + where)": {
+    "operations": 36,
+    "products": 0,
+    "cpu_ms": 2.778,
+    "cuda_ms": 0.431
+   },
+   "table, one-hot @ table": {
+    "operations": 23,
+    "products": 3,
+    "cpu_ms": 0.738,
+    "cuda_ms": 0.431
+   },
+   "table, by row number": {
+    "operations": 19,
+    "products": 0,
+    "cpu_ms": 0.372,
+    "cuda_ms": 0.347
+   }
+  },
+  "audio top-k/top-p (32 x 1025)": {
+   "sort + scatter": {
+    "operations": 16,
+    "products": 0,
+    "cpu_ms": 1.015,
+    "cuda_ms": 0.35
+   },
+   "one-hot": {
+    "operations": 44,
+    "products": 2,
+    "cpu_ms": 3.62,
+    "cuda_ms": 0.618
+   },
+   "by index": {
+    "operations": 14,
+    "products": 0,
+    "cpu_ms": 0.766,
+    "cuda_ms": 0.3
+   }
+  },
+  "text top-k/top-p (1 x 155648)": {
+   "sort + scatter": {
+    "operations": 16,
+    "products": 0,
+    "cpu_ms": 2.774,
+    "cuda_ms": 0.578
+   },
+   "one-hot": {
+    "operations": 44,
+    "products": 2,
+    "cpu_ms": 30.421,
+    "cuda_ms": 1.854
+   },
+   "by index": {
+    "operations": 14,
+    "products": 0,
+    "cpu_ms": 1.651,
+    "cuda_ms": 0.529
+   }
+  }
+ }
+}
